@@ -5,13 +5,20 @@ Icons and colours come from [superfile](https://github.com/yorukot/superfile).
 
 ## Install
 
+For macOS, with [uv](https://docs.astral.sh/uv/):
+
 ```sh
-uv tool install .
-nook --setup-iterm   # iTerm2 only, makes Cmd+S, Ctrl +/- and the icons work
-nook                 # or: nook ~/some/folder
+uv tool install git+https://github.com/ltorl/nook
 ```
 
-You need a [Nerd Font](https://www.nerdfonts.com) for the icons.
+No uv yet? With Homebrew: `brew install uv && uv tool install git+https://github.com/ltorl/nook`
+
+Then run `nook`, or `nook ~/some/folder`.
+
+- **Icons** need a [Nerd Font](https://www.nerdfonts.com).
+- **iTerm2:** run `nook --setup-iterm` once to make `Cmd+S`, zooming and the icons work.
+- **Moving to the Trash** needs macOS 15 or later.
+- **Update** with `uv tool upgrade nook`, remove with `uv tool uninstall nook`.
 
 ## Preview
 
